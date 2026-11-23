@@ -1,6 +1,6 @@
 # 🏁 Guide LapLens in italiano
 
-LapLens usa una telecamera per rilevare le macchinine vicino al traguardo e gestire tempi e classifiche. Le guide descrivono la **beta 0.0.207**: alcune schermate e funzioni possono cambiare.
+LapLens usa una telecamera per rilevare le macchinine vicino al traguardo e gestire tempi e classifiche. Le guide descrivono la **beta 0.0.208**: alcune schermate e funzioni possono cambiare.
 
 - [Installazione e primo avvio](Installazione-e-primo-avvio)
 - [Telecamera, pista e traguardo](Telecamera-pista-e-traguardo)
@@ -9,6 +9,6 @@ LapLens usa una telecamera per rilevare le macchinine vicino al traguardo e gest
 - [Risultati e aggiornamenti](Risultati-e-aggiornamenti)
 - [Problemi frequenti e diagnostica](Problemi-e-diagnostica)
 
-Per completare la configurazione servono da **2 a 8 partecipanti**. Verifica riconoscimento e conteggio sulla tua pista prima di una gara.
+La configurazione supporta da **1 a 8 partecipanti**. Con una sola auto sono disponibili soltanto le prove libere. Verifica riconoscimento e conteggio sulla tua pista prima di una gara.
 
 Per domande o problemi, apri una [segnalazione](https://github.com/rovi92/LapLens-Releases/issues). Controlla video e diagnostica prima di condividerli pubblicamente.

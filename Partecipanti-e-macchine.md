@@ -1,6 +1,6 @@
 # Partecipanti e registrazione delle macchine
 
-La configurazione richiede da **2 a 8 partecipanti**. Inserisci per ciascuno un nickname e un numero gara unici, poi registra la sua macchina.
+La configurazione supporta da **1 a 8 partecipanti**. Con una sola auto sono disponibili soltanto le prove libere. Inserisci per ciascuno un nickname e un numero gara unici, poi registra la sua macchina.
 
 1. Scegli il partecipante e avvia la registrazione.
 2. Metti **una sola macchina** nella zona osservata; rimuovi la mano e attendi che sia visibile in modo nitido.

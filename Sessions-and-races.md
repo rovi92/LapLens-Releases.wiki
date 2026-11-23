@@ -4,6 +4,8 @@
 
 After base setup, choose the sessions to run: **practice**, **qualifying**, **Race 1** and **Race 2**. Configure the available duration, lap and scoring options.
 
+With **one car**, only free practice is available, with a time or lap limit. When practice ends, results remain on screen; you can stay there or open and save the final summary.
+
 Practice and qualifying display standings and driver lap details. Use the available controls to finish a session and advance.
 
 For a race, position the cars and choose **Start race**. The red-light duration can be configured before the start. During the race, follow the live standings and use the available pause or finish controls when needed.

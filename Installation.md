@@ -7,7 +7,7 @@
 - 64-bit Windows and a camera recognized by Windows.
 - A **Full HD 1080p (1920 × 1080)** camera and at least **30 FPS actually processed** by the app during testing.
 - A rigid camera mount positioned approximately **30 cm above the track**, with a clear view of the finish line and detection area.
-- **2 to 8 participants**, each with a registered car.
+- **1 to 8 participants**, each with a registered car. One-car sessions support free practice only.
 
 LapLens is designed for **1:76 and 1:64 scale** cars. Other scales may be tried, but are outside the reference setup and are not guaranteed to work.
 
@@ -17,7 +17,7 @@ The 30 cm height is a reference for framing and drawing the ROI, not a universal
 
 ## Install
 
-1. Open the [0.0.207 beta release](https://github.com/rovi92/LapLens-Releases/releases/tag/v0.0.207) and download **LapLens-Setup-0.0.207-win-x64.exe**.
+1. Open the [0.0.208 beta release](https://github.com/rovi92/LapLens-Releases/releases/tag/v0.0.208) and download **LapLens-Setup-0.0.208-win-x64.exe**.
 2. Close any running copy of the app and run the installer.
 3. Choose the installation folder and optionally create a desktop shortcut.
 4. Launch LapLens and connect the camera.

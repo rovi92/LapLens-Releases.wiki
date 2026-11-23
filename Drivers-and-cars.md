@@ -2,7 +2,7 @@
 
 [Italiano](Partecipanti-e-macchine) · [Wiki home](Home)
 
-Setup requires **2 to 8 participants**. Enter a unique nickname and race number for each one, then register their car.
+Setup supports **1 to 8 participants**. With one car, only free practice is available. Enter a unique nickname and race number for each participant, then register their car.
 
 1. Select the participant and start registration.
 2. Place **one car only** inside the observed region. Remove your hand and wait for a clear image.

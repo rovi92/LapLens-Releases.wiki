@@ -5,7 +5,7 @@
 - Windows a 64 bit e una telecamera riconosciuta dal sistema.
 - Telecamera con qualità **Full HD 1080p (1920 × 1080)** e almeno **30 FPS effettivamente elaborati** dall'app durante la prova.
 - Un supporto rigido per fissare la telecamera indicativamente a **30 cm dalla pista**, con il traguardo e la zona utile ben visibili.
-- Da 2 a 8 partecipanti con una macchina per ciascuno.
+- Da 1 a 8 partecipanti con una macchina per ciascuno. Con una sola auto sono disponibili solo le prove libere.
 
 LapLens è pensato per macchinine in scala **1:76 e 1:64**. Altre scale possono essere provate, ma non sono l'obiettivo della configurazione di riferimento e il loro funzionamento non è garantito.
 
@@ -15,7 +15,7 @@ I 30 cm sono l'altezza di riferimento per preparare la ripresa e disegnare la RO
 
 ## Installa
 
-1. Apri la [release 0.0.207 beta](https://github.com/rovi92/LapLens-Releases/releases/tag/v0.0.207) e scarica l'installer Windows x64.
+1. Apri la [release 0.0.208 beta](https://github.com/rovi92/LapLens-Releases/releases/tag/v0.0.208) e scarica l'installer Windows x64.
 2. Chiudi eventuali copie aperte dell'app e avvia l'installer.
 3. Scegli la cartella e, se lo desideri, crea l'icona sul desktop.
 4. Avvia LapLens e collega la telecamera.
